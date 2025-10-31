@@ -1,0 +1,36 @@
+# Virtual environments
+venv/
+.env
+*.env
+
+# Python cache & temporary files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE / editor files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Output folders
+output/
+*.xlsx~
+*.csv~
+
+# Dependencies (optional)
+*.egg-info/
+build/
+dist/
+
+# Reports or generated files
+*.pdf
+*.html

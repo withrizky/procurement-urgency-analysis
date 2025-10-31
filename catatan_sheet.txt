@@ -1,0 +1,11 @@
+inventory.category_id → categories.category_id
+
+inventory.supplier_id → suppliers.supplier_id
+
+purchase_orders.item_id → inventory.item_id
+
+deliveries.order_id → purchase_orders.order_id
+
+usage_history.item_id → inventory.item_id
+
+budget_plan.category_id → categories.category_id
