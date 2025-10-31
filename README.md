@@ -25,19 +25,19 @@ Dengan analisis ini, tim pengadaan dapat menentukan prioritas pembelian secara l
 
 ---
 # ⚙️ Cara Menjalankan
-# 1️⃣ Clone repository
-git clone https://github.com/withrizky/procurement-urgency-analysis.git
-cd procurement-urgency-analysis
+## 1️⃣ Clone repository
+- git clone https://github.com/withrizky/procurement-urgency-analysis.git
+- cd procurement-urgency-analysis
 
-# 2️⃣ Buat virtual environment
-python -m venv venv
-source venv/bin/activate  # (Windows: venv\Scripts\activate)
+## 2️⃣ Buat virtual environment
+- python -m venv venv
+- source venv/bin/activate  # (Windows: venv\Scripts\activate)
 
-# 3️⃣ Install dependensi
-pip install -r requirements.txt
+## 3️⃣ Install dependensi
+- pip install -r requirements.txt
 
-# 4️⃣ Jalankan analisis
-python src/main.py
+## 4️⃣ Jalankan analisis
+- python src/main.py
 ---
 📊 Contoh Hasil Analisis
 | item_name   | supplier_name      | urgency_score | priority_level |
